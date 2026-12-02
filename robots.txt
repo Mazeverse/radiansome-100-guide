@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://radiansome-100-guide.vercel.app/sitemap.xml

@@ -1,2 +1,4 @@
-# radiansome-100-guide
-GitHub 저장소 루트에 index.html과 robots.txt를 업로드하고 Vercel Other 프리셋으로 배포하세요. 실제 URL 확정 후 canonical, sitemap 및 네이버 인증 코드를 추가하세요.
+# 래디언솜 구매 안내
+GitHub 저장소 루트에 파일을 업로드하고 Vercel에서 정적 사이트로 배포하세요.
+배포 URL: https://radiansome-100-guide.vercel.app/
+네이버 소유 확인 및 사이트맵 제출은 배포 후 진행하세요.
